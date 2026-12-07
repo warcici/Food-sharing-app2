@@ -1,0 +1,11 @@
+{
+  "name": "@warcici/pickup-queue",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Deterministic portion allocation for food pickup queues",
+  "type": "module",
+  "exports": "./index.js",
+  "license": "MIT",
+  "engines": { "node": ">=22" },
+  "scripts": { "test": "node --test", "example": "node example.js" }
+}
